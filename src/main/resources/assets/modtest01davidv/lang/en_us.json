@@ -1,0 +1,13 @@
+{
+  "itemGroup.modtest01davidv": "Example Mod Tab",
+  "block.modtest01davidv.example_block": "Example Block",
+  "item.modtest01davidv.example_item": "Example Item",
+
+  "modtest01davidv.configuration.title": "ModTest01DavidV Configs",
+  "modtest01davidv.configuration.section.modtest01davidv.common.toml": "ModTest01DavidV Configs",
+  "modtest01davidv.configuration.section.modtest01davidv.common.toml.title": "ModTest01DavidV Configs",
+  "modtest01davidv.configuration.items": "Item List",
+  "modtest01davidv.configuration.logDirtBlock": "Log Dirt Block",
+  "modtest01davidv.configuration.magicNumberIntroduction": "Magic Number Text",
+  "modtest01davidv.configuration.magicNumber": "Magic Number"
+}
