@@ -1,4 +1,8 @@
 {
   "item.modtest01davidv.azurite": "Azurite",
-  "item.modtest01davidv.raw_azurite": "Raw azurite"
+  "item.modtest01davidv.raw_azurite": "Raw azurite",
+
+  "creativetab.modtest01davidv.azurite_items": "Azurite tab",
+  "creativetab.modtest01davidv.azurite_blocks": "Azurite blocks tab"
+
 }
