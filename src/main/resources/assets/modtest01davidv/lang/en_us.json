@@ -1,8 +1,16 @@
 {
   "item.modtest01davidv.azurite": "Azurite",
-  "item.modtest01davidv.raw_azurite": "Raw azurite",
+  "item.modtest01davidv.raw_azurite": "Raw Azurite",
 
-  "creativetab.modtest01davidv.azurite_items": "Azurite tab",
-  "creativetab.modtest01davidv.azurite_blocks": "Azurite blocks tab"
+  "block.modtest01davidv.azurite_block": "Block of Azurite",
+  "block.modtest01davidv.raw_azurite_block": "Block of Raw Azurite",
+  "block.modtest01davidv.azurite_ore": "Azurite Ore",
+  "block.modtest01davidv.azurite_deepslate_ore": "Azurite Deepslate Ore",
+  "block.modtest01davidv.azurite_nether_ore": "Azurite Nether Ore",
+  "block.modtest01davidv.azurite_end_ore": "Azurite End Ore",
+
+
+  "creativetab.modtest01davidv.azurite_items": "Azurite Tutorial Items",
+  "creativetab.modtest01davidv.azurite_blocks": "Azurite Tutorial Blocks"
 
 }
